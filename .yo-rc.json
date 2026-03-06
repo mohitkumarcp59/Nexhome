@@ -1,0 +1,8 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "version": "1.4.1",
+    "libraryName": "nexshare-workflow",
+    "libraryId": "f8abe00b-7d8b-4600-841a-253fc008d8f7",
+    "environment": "onprem"
+  }
+}
